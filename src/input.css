@@ -4,6 +4,17 @@
     .nav_link{
         @apply hover:text-gray-900 transition-all duration-300 ease-in-out;
     }
+    html{
+        @apply scroll-smooth;
+    }
+
+    .features_icon{
+        @apply w-24 h-24 mb-6 flex justify-center items-center rounded-full;
+    }
+
+    .feature__item{
+        @apply flex flex-col items-center;
+    }
 }
 
 .partner_image{

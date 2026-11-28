@@ -40,8 +40,7 @@ navLinks.forEach((link) => {
 const partnerSwiper = new Swiper('.partner-swiper', {
   loop: true,
   slidesPerView: 'auto',
-  //spaceBetween: 40,
-  speed: 3000,
+  speed: 7000,
   allowTouchMove: false,
   autoplay: {
     delay: 0,
