@@ -5,7 +5,7 @@
         @apply hover:text-gray-900 transition-all duration-300 ease-in-out;
     }
     html{
-        @apply scroll-smooth;
+        /* @apply scroll-smooth; */
     }
 
     .features_icon{
