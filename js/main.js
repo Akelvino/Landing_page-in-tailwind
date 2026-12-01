@@ -52,11 +52,16 @@ const partnerSwiper = new Swiper('.partner-swiper', {
 
 const swiper = new Swiper('.testimonial_swiper', {
   loop: true,
-  slidesPerView: 1,
+  speed: 5000,
   spaceBetween: 16,
+  clickable:true,
+  autoplay:{
+    delay:0,
+  },
   navigation: {
     nextEl: '.swiper-button-next',
     prevEl: '.swiper-button-prev',
+    pauseOnMouseEnter: true
   },
 
   breakpoints: {
