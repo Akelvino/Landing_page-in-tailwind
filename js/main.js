@@ -48,3 +48,25 @@ const partnerSwiper = new Swiper('.partner-swiper', {
     pauseOnMouseEnter: true
   },
 });
+
+
+const swiper = new Swiper('.testimonial_swiper', {
+  loop: true,
+  slidesPerView: 1,
+  spaceBetween: 16,
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+
+  breakpoints: {
+    768: {
+      slidesPerView: 2,
+    },
+    1024: {
+      slidesPerView: 3,
+    },
+  },
+
+
+});
