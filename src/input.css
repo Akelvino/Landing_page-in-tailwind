@@ -22,6 +22,14 @@
     .swiper-navigation-icon{
         @apply text-white;
     }
+
+    .footer_icon{
+        @apply bg-gray-200 w-10 h-10 rounded-full flex justify-center items-center hover:bg-blue-600 cursor-pointer transition-all duration-300 hover:text-white text-4xl;
+    }
+
+    .nav_links{
+        @apply text-gray-600 hover:text-gray-900 transition-all durayion-300;
+    }
 }
 
 .partner_image{
