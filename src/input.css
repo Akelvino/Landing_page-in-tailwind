@@ -5,7 +5,7 @@
         @apply hover:text-gray-900 transition-all duration-300 ease-in-out;
     }
     html{
-        /* @apply scroll-smooth; */
+        @apply scroll-smooth;
     }
 
     .features_icon{
@@ -28,7 +28,7 @@
     }
 
     .nav_links{
-        @apply text-gray-600 hover:text-gray-900 transition-all durayion-300;
+        @apply text-gray-600 hover:text-gray-900 transition-all duration-300;
     }
 }
 

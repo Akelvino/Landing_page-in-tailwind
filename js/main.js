@@ -72,6 +72,25 @@ const swiper = new Swiper('.testimonial_swiper', {
       slidesPerView: 3,
     },
   },
-
-
 });
+
+const sr = ScrollReveal({
+    origin: 'bottom',
+    distance: '60px',
+    duration: 3000,
+    delay: 600,
+    reset: true,
+});
+
+sr.reveal(".hero__content", { origin: 'top' });
+sr.reveal(".hero__image", { origin: 'right' });
+sr.reveal(".partner__content");
+sr.reveal(".about__content");
+sr.reveal(".about__item",{distance:'100px', interval:700});
+sr.reveal(".feature__item",{distance:'100px', interval:700});
+sr.reveal(".help__content");
+sr.reveal(".schedule__image",{origin:'left'});
+sr.reveal(".schedule__item",{origin:'right'});
+sr.reveal(".pricing__content");
+sr.reveal(".services__content");
+sr.reveal(".testimonials__content");
